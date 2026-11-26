@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "source": {},
+  "resolved": {
+    "account_id": "ae792d63fb6118270dd701f49aabe4e7",
+    "compatibility_date": "2026-02-24",
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "sharad-utsav-booking-db",
+        "database_id": "9919b588-3e97-4dae-9cdb-2cbce0338a72",
+        "migrations_dir": "./db/migrations"
+      }
+    ],
+    "name": "sharad-utsav-booking"
+  },
+  "text": "{\n  \"account_id\": \"ae792d63fb6118270dd701f49aabe4e7\",\n  \"compatibility_date\": \"2026-02-24\",\n  \"d1_databases\": [\n    {\n      \"binding\": \"DB\",\n      \"database_name\": \"sharad-utsav-booking-db\",\n      \"database_id\": \"9919b588-3e97-4dae-9cdb-2cbce0338a72\",\n      \"migrations_dir\": \"./db/migrations\"\n    }\n  ],\n  \"name\": \"sharad-utsav-booking\"\n}\n"
+}

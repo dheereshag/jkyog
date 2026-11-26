@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795716810532,
+      "tag": "20261126181330_chilly_king_bedlam",
+      "breakpoints": true
+    }
+  ]
+}
